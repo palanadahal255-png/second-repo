@@ -1,0 +1,12 @@
+.books{
+    font-family: arial;
+}
+.title{
+    border-style: solid;
+    border-color: rgb(150, 150, 150);
+    width: 300px;
+    padding-left: 16px;
+    padding-bottom: 21px;
+    border-width: 2px;
+
+}
